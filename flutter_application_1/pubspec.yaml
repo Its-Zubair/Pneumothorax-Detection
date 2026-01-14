@@ -1,0 +1,28 @@
+name: pneumothorax_detector
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.4
+  image_picker_web: ^3.1.1
+  tflite_flutter: ^0.11.0
+  image: ^4.1.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # ONLY the model is needed now.
+    - assets/pneumothorax_densenet_weighted.tflite
+    - assets/xray_placeholder.png  # <--- ADD THIS LINE
